@@ -1,20 +1,20 @@
 {
-  "name": "blockdiag",
-  "package": "blockdiag",
-  "version": "1.0.0",
-  "title": "مكتبة blockdiag — مكتبة blockdiag للغة APL للغة APL",
-  "description": "مكتبة blockdiag للغة APL. كلمات عربية للغة APL تلف حزمة blockdiag.",
-  "entry": "blockdiag_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "blockdiag"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "blockdiag"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-blockdiag"
+ "name": "blockdiag",
+ "package": "blockdiag",
+ "version": "1.0.0",
+ "title": "مكتبة blockdiag للغة APL",
+ "description": "مكتبة blockdiag للغة APL. كلمات عربية للغة APL تلف حزمة blockdiag.",
+ "entry": "blockdiag_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "blockdiag"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "blockdiag"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-blockdiag"
 }
