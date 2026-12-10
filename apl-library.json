@@ -3,7 +3,7 @@
  "package": "blockdiag",
  "version": "1.0.0",
  "title": "مكتبة blockdiag للغة APL",
- "description": "مكتبة blockdiag للغة APL. كلمات عربية للغة APL تلف حزمة blockdiag.",
+ "description": "توليد صور المخططات الصندوقية من نص بأسماء عربية: تحليل النص وخصائص العقد.",
  "entry": "blockdiag_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
